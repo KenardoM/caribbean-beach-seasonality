@@ -1,0 +1,4 @@
+site_id,storms_removed,images_removed,A1_before,A1_after,landward_month_before,landward_month_after,p_after,threshold_annual_amp,threshold_max_month,artefact_from_threshold_m,artefact_from_sun_angle_m,artefact_share_of_A1
+JAM_0009,"BERYL, DELTA, EARL, ELSA, GRACE, IDA, LAURA, MELISSA, NANA, RAFAEL",89,3.493,3.406,6.692,6.526,0.000,0.135,12.818,1.093,0.149,0.356
+JAM_0016,"BERYL, DELTA, EARL, ELSA, GRACE, LAURA, LISA, MATTHEW, MELISSA, NANA, OSCAR, RAFAEL",92,4.627,4.835,4.639,4.609,0.000,0.154,12.755,0.418,0.108,0.114
+JAM_0012,"BERYL, DELTA, EARL, ELSA, GRACE, IDA, LAURA, MELISSA, NANA, RAFAEL",87,6.958,6.938,6.544,6.440,0.000,0.136,12.737,0.821,0.156,0.140

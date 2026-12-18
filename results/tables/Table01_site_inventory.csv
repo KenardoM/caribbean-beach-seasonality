@@ -1,0 +1,20 @@
+region,region_name,candidates,selected,reef_fronted_selected,median_length_m
+ABC,ABC & Venezuelan islands,112,14,6,939
+BAH,"Bahamas, Turks & Caicos",339,32,32,978
+BLZ,Belize,151,17,5,786
+COL,Colombia (Caribbean),76,12,2,1040
+CRN,Costa Rica & Nicaragua (Caribbean),70,11,5,2635
+CUB,Cuba,266,26,26,1025
+CYM,Cayman Islands,9,4,4,907
+HIS,Hispaniola,150,17,15,912
+HON,Honduras (Caribbean),70,11,9,1017
+JAM,Jamaica,22,6,5,650
+LAN,Lesser Antilles (north),167,18,17,746
+LAS,Lesser Antilles (south),137,16,15,722
+MEX,Mexico (Quintana Roo),77,12,10,878
+PAN,Panama (Caribbean),49,9,6,905
+PRV,Puerto Rico & Virgin Is.,142,16,15,791
+SAP,San Andrés & Providencia,7,4,4,976
+TTO,Trinidad & Tobago,36,8,2,973
+VEN,Venezuela coast,155,17,8,758
+ALL,All regions,2035,250,186,872

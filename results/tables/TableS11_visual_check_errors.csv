@@ -1,0 +1,9 @@
+method,sensor,season,images,median_m,q25_m,q75_m,median_abs_m,share_cant_tell
+fixed,Landsat,Apr–Sep,17,9.260,4.738,12.850,9.943,0.150
+fixed,Landsat,Oct–Mar,24,4.885,-7.084,10.808,9.928,0.143
+fixed,S2,Apr–Sep,22,7.353,-0.148,11.119,8.983,0.043
+fixed,S2,Oct–Mar,25,-2.164,-11.638,6.310,7.844,0.107
+otsu_all,Landsat,Apr–Sep,17,9.000,6.000,13.000,11.000,0.150
+otsu_all,Landsat,Oct–Mar,24,7.000,-1.500,10.750,10.000,0.143
+otsu_all,S2,Apr–Sep,22,8.000,0.250,12.750,9.000,0.043
+otsu_all,S2,Oct–Mar,25,4.000,-6.000,9.000,9.000,0.107

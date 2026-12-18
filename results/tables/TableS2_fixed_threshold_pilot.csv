@@ -1,0 +1,4 @@
+site_id,fixed_threshold,n_otsu,n_fixed,A1_otsu_m,A1_fixed_m,landward_month_otsu,landward_month_fixed,timing_shift_months,p_fixed,robust
+JAM_0009,0.186,338,332,3.406,5.423,6.526,12.906,-5.620,0.000,False
+JAM_0016,0.127,350,345,4.835,7.157,4.609,1.892,-2.717,0.000,False
+JAM_0012,0.143,334,324,6.938,2.643,6.440,1.530,-4.910,0.000,False

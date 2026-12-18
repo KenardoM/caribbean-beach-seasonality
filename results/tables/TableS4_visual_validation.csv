@@ -1,0 +1,5 @@
+method,label,share_best_all,Apr–Jul,Aug–Nov,Dec–Mar
+otsu_all,"MNDWI, image Otsu",0.404,0.556,0.412,0.333
+fixed,"MNDWI, fixed threshold",0.447,0.333,0.412,0.524
+sw_mndwi,"MNDWI, sand/water Otsu",0.106,0.111,0.118,0.095
+mid_nir,NIR half-way (unmixing),0.043,0.000,0.059,0.048

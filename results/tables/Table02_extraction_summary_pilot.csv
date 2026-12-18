@@ -1,0 +1,4 @@
+site_id,transects,images_clear,images_with_shoreline,positions,median_transects_per_image,ambiguous_frac,first,last,region,name,facing,reef_fronted,years,shorelines_per_year
+JAM_0009,9,445,441,3684,9.000,0.076,2016-01-19,2026-10-23,JAM,Bloody Bay Beach,NW,True,10.760,40.986
+JAM_0016,6,451,450,2554,6.000,0.030,2016-01-06,2026-10-30,JAM,,E,True,10.815,41.611
+JAM_0012,29,449,448,11202,28.000,0.033,2016-01-19,2026-10-28,JAM,Seven Mile Beach,W,True,10.773,41.584

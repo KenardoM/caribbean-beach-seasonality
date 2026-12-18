@@ -1,0 +1,5 @@
+method,sensor,sites,beta_m_per_unit,beta_lo,beta_hi,shift_at_0.05_m,site_spread_iqr
+otsu_all,S2,237,-113.350,-120.770,-102.754,-5.668,64.967
+otsu_all,Landsat,240,-141.054,-152.338,-132.399,-7.053,85.122
+fixed,S2,236,46.594,40.858,55.114,2.330,64.041
+fixed,Landsat,240,47.535,39.026,59.815,2.377,79.587

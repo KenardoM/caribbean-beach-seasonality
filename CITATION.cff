@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this material, please cite the paper and this archive."
+title: "Carried Off or Covered Up? Code, pre-registered rules and results for a satellite study of the wave and sea-level forcing of Caribbean beach seasonality"
+type: software
+version: "1.0.0"
+date-released: "2026-12-18"
+license: MIT
+authors:
+  - family-names: "Matherson"
+    given-names: "Kenardo"
+    affiliation: "Independent researcher, Kingston, Jamaica"
+    email: "kenardomatherson1@gmail.com"
+keywords:
+  - beach seasonality
+  - satellite-derived shorelines
+  - Caribbean
+  - sea level
+  - waves
+  - Sentinel-2
+  - Landsat
+  - Google Earth Engine
+preferred-citation:
+  type: article
+  title: "Carried Off or Covered Up? An Investigation and Classification of the Wave and Sea-Level Forcing of Caribbean Beach Seasonality Using Satellite Imagery"
+  authors:
+    - family-names: "Matherson"
+      given-names: "Kenardo"
+  year: 2027
+  status: in-preparation

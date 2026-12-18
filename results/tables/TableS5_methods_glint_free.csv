@@ -1,0 +1,16 @@
+site_id,method,label,n_images,slope,A1_m,A1_lo,A1_hi,landward_month,month_lo,month_hi,p_seasonal,resid_std_m
+JAM_0009,otsu_all,"MNDWI, image Otsu",123,0.088,10.186,3.677,23.248,6.455,4.162,6.883,0.001,3.963
+JAM_0009,fixed,"MNDWI, fixed threshold",119,0.088,22.086,10.351,35.543,6.360,6.109,6.794,0.001,4.791
+JAM_0009,sw_mndwi,"MNDWI, sand/water Otsu",116,0.090,3.150,1.572,34.763,10.175,5.713,12.763,0.232,6.805
+JAM_0009,mid_nir,NIR half-way (unmixing),110,0.063,11.737,6.614,35.295,7.039,6.558,8.339,0.000,2.944
+JAM_0009,mid_swir,SWIR half-way (unmixing),109,0.065,14.278,5.705,43.577,6.810,6.351,8.258,0.000,3.464
+JAM_0016,otsu_all,"MNDWI, image Otsu",109,0.040,10.771,4.440,51.149,5.587,1.150,6.494,0.000,5.118
+JAM_0016,fixed,"MNDWI, fixed threshold",108,0.053,23.471,5.569,69.311,6.401,1.172,6.826,0.000,6.203
+JAM_0016,sw_mndwi,"MNDWI, sand/water Otsu",48,0.053,48.450,6.682,101.878,6.828,4.306,11.360,0.000,5.043
+JAM_0016,mid_nir,NIR half-way (unmixing),48,0.048,32.597,4.381,75.739,6.709,5.539,10.908,0.005,4.099
+JAM_0016,mid_swir,SWIR half-way (unmixing),47,0.058,33.053,8.671,66.537,6.712,5.746,7.747,0.000,2.857
+JAM_0012,otsu_all,"MNDWI, image Otsu",129,0.143,6.086,1.452,23.274,6.236,12.880,11.218,0.000,4.537
+JAM_0012,fixed,"MNDWI, fixed threshold",122,0.105,2.341,1.080,25.827,4.537,11.650,6.656,0.001,4.416
+JAM_0012,sw_mndwi,"MNDWI, sand/water Otsu",124,0.072,7.378,1.522,33.853,11.924,6.974,5.040,0.658,9.351
+JAM_0012,mid_nir,NIR half-way (unmixing),122,0.113,2.184,0.533,22.850,5.899,12.167,11.532,0.010,3.617
+JAM_0012,mid_swir,SWIR half-way (unmixing),118,0.110,1.582,0.713,36.875,12.525,11.053,6.606,0.005,4.201

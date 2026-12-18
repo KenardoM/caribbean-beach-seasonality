@@ -1,0 +1,4 @@
+site_id,n_images,A1_m,A1_lo,A1_hi,landward_month,month_lo,month_hi,phase_ci_width_months,A2_m,trend_m_yr,resid_std_m,p_seasonal,slope_used,passes,name,facing,reef_fronted,alias_annual_amp_m,sa_ssa_annual_amp_cm
+JAM_0009,371,3.493,2.784,4.357,6.692,6.191,7.224,1.033,1.145,0.156,4.206,0.000,0.105,True,Bloody Bay Beach,NW,True,0.569,0.031
+JAM_0016,389,4.627,3.250,5.946,4.639,4.008,5.361,1.353,1.666,-0.061,6.117,0.000,0.075,True,,E,True,1.229,0.031
+JAM_0012,368,6.958,5.957,7.930,6.544,6.276,6.822,0.545,1.861,0.006,4.505,0.000,0.073,True,Seven Mile Beach,W,True,0.872,0.031

@@ -1,0 +1,17 @@
+method,site_id,cells,n_summer,n_winter,diff_summer_minus_winter_m,diff_lo_m,diff_hi_m,fake_A1_m,A1_m,share_of_A1,fake_narrow_season,tier,verdict
+otsu_all,ABC_0035,0,0,6,,,,,11.208,,,B (radar-dependent),n/a
+otsu_all,BAH_0288,2,8,8,4.500,1.250,7.250,2.880,3.852,0.748,Oct–Mar,A,biased
+otsu_all,COL_0073,2,5,6,-2.250,-11.500,8.000,1.440,3.112,0.463,Apr–Sep,B (radar-dependent),caution
+otsu_all,CUB_0007,2,8,6,-1.500,-9.500,6.250,0.960,3.240,0.296,Apr–Sep,-,caution
+otsu_all,LAS_0031,1,4,7,4.000,-3.512,18.000,2.560,2.906,0.881,Oct–Mar,-,biased
+otsu_all,MEX_0011,2,7,8,7.500,3.000,14.000,4.800,5.672,0.846,Oct–Mar,-,biased
+otsu_all,PRV_0002,2,7,8,-4.250,-10.000,6.500,2.720,4.817,0.565,Apr–Sep,-,biased
+otsu_all,ALL,11,39,49,1.091,-1.545,5.137,0.698,3.852,0.181,Oct–Mar,,ok
+fixed,ABC_0035,0,0,6,,,,,13.842,,,B (radar-dependent),n/a
+fixed,BAH_0288,2,8,8,4.819,1.955,8.969,3.084,6.022,0.512,Oct–Mar,A,biased
+fixed,COL_0073,2,5,6,-0.705,-8.080,10.769,0.451,2.880,0.157,Apr–Sep,B (radar-dependent),ok
+fixed,CUB_0007,2,8,6,-0.341,-9.476,7.212,0.218,4.633,0.047,Apr–Sep,-,ok
+fixed,LAS_0031,1,4,7,6.872,-0.780,20.174,4.398,5.248,0.838,Oct–Mar,-,biased
+fixed,MEX_0011,2,7,8,9.695,4.239,19.704,6.205,4.534,1.369,Oct–Mar,-,biased
+fixed,PRV_0002,2,7,8,-1.102,-7.064,8.260,0.706,7.111,0.099,Apr–Sep,-,ok
+fixed,ALL,11,39,49,2.873,0.399,7.185,1.839,5.248,0.350,Oct–Mar,,caution

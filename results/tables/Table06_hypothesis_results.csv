@@ -1,0 +1,18 @@
+test,sites,result,verdict
+Timing,tier G,55/73 narrowest Nov–Feb; 6 mid-Aug–Oct,
+H1,tier G,n=73; median distance to force peak 1.0 mo vs sea level 3.0 mo; p=9.5e-08,supported
+H1 (onshore wind),tier G,n=73; median distance to force peak 1.5 mo vs sea level 3.0 mo; p=0.000311,supported
+H1,strict tier A,n=11; median distance to force peak 1.1 mo vs sea level 2.7 mo; p=0.0508,not supported
+H1 (onshore wind),strict tier A,n=11; median distance to force peak 1.3 mo vs sea level 2.7 mo; p=0.0737,not supported
+H2,tier G,n=73; A1 > passive at 100%; timed like passive at 10%; median A1/passive 6.0,supported
+H2,strict tier A,n=11; A1 > passive at 100%; timed like passive at 18%; median A1/passive 6.1,supported
+H3,tier G,"73 sites, 6473 months; waves -0.68 m [-0.96, -0.41]; sea level -0.19 m [-0.57, +0.20]",supported
+H3,strict tier A,"11 sites, 1040 months; waves +0.34 m [-0.05, +0.68]; sea level +0.12 m [-0.90, +1.55]",not supported
+H3b,all sites,"241 sites, 22143 months; waves -0.30 m [-0.41, -0.19]; sea level -0.45 m [-0.61, -0.28]",supported
+H5,all sites,wave-dominated 55; sea-level-dominated 46; mixed 73; opposite sign 18; unresolved 48; unresolved (too few months) 1,
+H5,tier G,wave-dominated 24; sea-level-dominated 10; mixed 30; opposite sign 4; unresolved 5,
+H5,strict tier A,wave-dominated 2; sea-level-dominated 3; mixed 4; opposite sign 2,
+H4,tier G,"E: n=20, mean month 1.6; N: n=34, mean month 1.0; S: n=11, mean month 8.5; W: n=8, mean month 1.1; reef False: n=34, mean month 1.6; reef True: n=39, mean month 12.8",
+Detection limit,all sites,tier G A1 ≥ 0.99 m (10th pct 2.51); passive A1 median 0.62 m; 239 of 241 sites' passive cycle below the 10th pct,
+S1 glint × wind,all sites,S2: change 11%; Landsat: change 9%,PASS
+S2 no storm windows,all sites,tier G 73; Nov–Feb 55 (75%); Aug–Oct 6; H1 supported; H2 supported; H5 (all sites) wave-dominated 54; sea-level-dominated 45; mixed 80; opposite sign 14; unresolved 48,
